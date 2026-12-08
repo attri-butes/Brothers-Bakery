@@ -74,29 +74,3 @@ All configurable business data and content are centralised in `js/config.js`:
 | `cake-black-forest.jpg` | Temporary Stock Substitute (Celebration Cake) | Wikimedia Commons |
 
 ---
-
-## Remaining Business Details to Confirm Before Public Launch
-
-1. **Primary WhatsApp Number:** Confirm whether `9858198105` or `9622083570` should receive WhatsApp enquiries.
-2. **Verified Menu Pricing:** Add confirmed prices in `js/config.js` if you want prices shown on product cards.
-3. **Additional Celebration Cake Photos & High-Res Logo:** Optionally replace the 3 temporary celebration cake stock photos and the `150 × 150` logo file with high-resolution originals.
-
----
-
-## Running Locally & Deploying to GitHub Pages
-
-### Run Locally
-- **Direct Open:** Double-click `index.html` to open in any modern browser.
-- **Local Static Server (recommended):**
-  ```bash
-  npx serve .
-  ```
-  or using Python:
-  ```bash
-  python -m http.server 8080
-  ```
-
-### Deploy Free on GitHub Pages
-1. Push the contents of this folder to the `main` branch of a GitHub repository.
-2. Open **Repository Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, and click **Save**.
